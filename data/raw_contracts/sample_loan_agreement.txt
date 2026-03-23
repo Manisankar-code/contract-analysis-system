@@ -1,0 +1,154 @@
+LOAN AGREEMENT
+
+This Loan Agreement ("Agreement") is entered into as of January 15, 2024 ("Effective Date"),
+by and between:
+
+OBLIGOR: TechVentures Inc., a Delaware corporation with its principal place of business at
+1234 Innovation Drive, San Francisco, California 94105 ("Borrower" or "Obligor");
+
+LENDER: Pacific Capital Bank, N.A., a national banking association with its principal office
+at 500 Market Street, San Francisco, California 94105 ("Lender").
+
+RECITALS
+
+WHEREAS, Borrower desires to obtain a term loan from Lender for general working capital
+purposes; and
+
+WHEREAS, Lender is willing to make such loan available to Borrower pursuant to the terms
+and conditions set forth herein.
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements set forth herein,
+the parties agree as follows:
+
+1. LOAN TERMS
+
+1.1 Principal Amount. Lender agrees to lend to Borrower the aggregate principal amount of
+Five Million Dollars ($5,000,000.00) (the "Loan Amount").
+
+1.2 Interest Rate. The unpaid principal balance of this Loan shall bear interest at a fixed
+rate of 5.25% per annum (the "Interest Rate"), calculated on the basis of a 360-day year.
+
+1.3 Maturity Date. The outstanding principal balance, together with all accrued and unpaid
+interest, shall be due and payable in full on January 15, 2029 ("Maturity Date"), unless
+earlier accelerated pursuant to the terms of this Agreement.
+
+1.4 Effective Date. This Agreement is effective as of January 15, 2024.
+
+2. PAYMENT TERMS
+
+2.1 Monthly Payments. Borrower shall make monthly payments of principal and interest
+beginning on February 15, 2024, and continuing on the 15th day of each calendar month
+thereafter until the Maturity Date. Each monthly installment shall be in the amount of
+$94,382.00, which amount represents equal monthly payments of principal and interest
+sufficient to amortize the Loan over a sixty (60) month period.
+
+2.2 Prepayment. Borrower may prepay the outstanding principal balance in full or in part
+at any time without penalty or premium. Any prepayment shall be applied first to accrued
+and unpaid interest and then to the outstanding principal balance.
+
+2.3 Late Payments. If any payment is not received within ten (10) days of the due date,
+Borrower shall pay a late charge equal to five percent (5%) of the overdue amount.
+
+3. REPRESENTATIONS AND WARRANTIES
+
+3.1 Borrower represents and warrants to Lender that:
+(a) Borrower is a corporation duly organized, validly existing, and in good standing under
+the laws of the State of Delaware;
+(b) The execution, delivery, and performance of this Agreement are within the corporate
+powers of Borrower and have been duly authorized;
+(c) Neither the execution nor the performance of this Agreement violates any law or
+agreement to which Borrower is a party.
+
+4. CONFIDENTIALITY
+
+4.1 Each party agrees to keep confidential all non-public information disclosed by the other
+party in connection with this Agreement ("Confidential Information"). Neither party shall
+disclose Confidential Information to any third party without the prior written consent of
+the disclosing party.
+
+4.2 The obligations of confidentiality shall survive the termination of this Agreement for
+a period of three (3) years.
+
+5. EVENTS OF DEFAULT AND TERMINATION
+
+5.1 Events of Default. Each of the following shall constitute an "Event of Default":
+(a) Borrower fails to pay any amount due hereunder within five (5) business days of the
+due date;
+(b) Any representation or warranty of Borrower proves to have been materially false when
+made;
+(c) Borrower becomes insolvent, makes a general assignment for the benefit of creditors,
+or files for bankruptcy protection.
+
+5.2 Remedies Upon Default. Upon the occurrence of an Event of Default, Lender may, at
+its option: (a) declare the entire unpaid principal balance immediately due and payable;
+(b) exercise any and all rights and remedies available at law or in equity.
+
+5.3 Termination. This Agreement may be terminated by mutual written consent of both
+parties or upon full repayment of all amounts due hereunder.
+
+6. INDEMNIFICATION
+
+6.1 Borrower shall indemnify, defend, and hold harmless Lender, its officers, directors,
+employees, agents, and successors from and against any and all claims, damages, losses,
+costs, and expenses (including reasonable attorneys' fees) arising out of or related to:
+(a) any breach by Borrower of any representation, warranty, or obligation under this
+Agreement; (b) any gross negligence or willful misconduct of Borrower.
+
+7. LIMITATION OF LIABILITY
+
+7.1 In no event shall either party be liable for any indirect, incidental, special, or
+consequential damages arising out of or related to this Agreement, even if such party
+has been advised of the possibility of such damages.
+
+7.2 Lender's liability under this Agreement shall not exceed the amount of the Loan
+actually disbursed.
+
+8. WARRANTIES
+
+8.1 Lender warrants that it has the authority to enter into this Agreement and that the
+Loan funds shall be disbursed in accordance with the terms herein.
+
+8.2 Borrower warrants that all information provided in connection with this Agreement
+is accurate and complete.
+
+9. ASSIGNMENT
+
+9.1 Borrower may not assign this Agreement or any of its rights or obligations hereunder
+without the prior written consent of Lender.
+
+9.2 Lender may, without the consent of Borrower, assign or transfer its rights and
+obligations under this Agreement to any affiliate or to any purchaser of Lender's
+loan portfolio.
+
+10. DISPUTE RESOLUTION
+
+10.1 Mediation. In the event of any dispute arising out of or relating to this Agreement,
+the parties shall first attempt to resolve such dispute through good-faith mediation.
+
+10.2 Arbitration. If mediation is unsuccessful within 30 days, any dispute shall be
+resolved by binding arbitration administered by the American Arbitration Association
+in accordance with its Commercial Arbitration Rules.
+
+10.3 Governing Law. This Agreement shall be governed by and construed in accordance
+with the laws of the State of California, without regard to its conflict of laws principles.
+
+11. GENERAL PROVISIONS
+
+11.1 Entire Agreement. This Agreement constitutes the entire agreement between the parties
+with respect to the subject matter hereof.
+
+11.2 Amendments. This Agreement may not be amended except by a written instrument signed
+by both parties.
+
+11.3 Severability. If any provision of this Agreement is held to be invalid or unenforceable,
+the remaining provisions shall continue in full force and effect.
+
+IN WITNESS WHEREOF, the parties hereto have executed this Agreement as of the date first
+written above.
+
+TECHVENTURES INC. (OBLIGOR)          PACIFIC CAPITAL BANK, N.A. (LENDER)
+
+By: _______________________           By: _______________________
+Name: James Rodriguez                 Name: Sarah Chen
+Title: Chief Executive Officer        Title: Senior Vice President
+Date: January 15, 2024               Date: January 15, 2024

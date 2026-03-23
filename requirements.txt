@@ -1,0 +1,35 @@
+# Contract Analysis System - Python Dependencies
+# Python 3.10+
+
+# ── Core NLP ──────────────────────────────────────────────────────────────────
+spacy>=3.7,<4.0          # NER (supplementary). Run: python -m spacy download en_core_web_sm
+nltk>=3.8                # Sentence tokenization
+
+# ── Transformers (optional – only needed for transformer upgrade path) ─────────
+# torch>=2.0
+# transformers>=4.30
+
+# ── OCR (optional – only needed for scanned PDFs / images) ────────────────────
+# pytesseract>=0.3.10    # Requires Tesseract-OCR binary installed separately
+# easyocr>=1.6           # GPU-capable fallback OCR
+# pdf2image>=1.16        # Converts scanned PDFs to PIL images (needs poppler)
+pdfplumber>=0.10         # Digital PDF text extraction (no binary deps)
+Pillow>=10.0             # Image handling
+
+# ── API Framework ─────────────────────────────────────────────────────────────
+fastapi>=0.100
+uvicorn[standard]>=0.23
+pydantic>=2.0
+python-multipart>=0.0.6  # File upload support in FastAPI
+
+# ── Web UI ────────────────────────────────────────────────────────────────────
+streamlit>=1.30
+pandas>=2.0
+plotly>=5.15
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0       # .env file support
+tqdm>=4.66
+
+# ── Development / Testing ─────────────────────────────────────────────────────
+pytest>=7.4
